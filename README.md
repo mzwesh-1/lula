@@ -227,6 +227,8 @@ node bin/soga.js sasl add if recordings/if.mp4 --signer "Name" --license CC-BY-4
 
 ## Adding a language
 
+To make Soga for a language outside South Africa (for example Kiswahili), follow [ADAPT-TO-A-NEW-LANGUAGE.md](ADAPT-TO-A-NEW-LANGUAGE.md).
+
 Copy `languages/zu.json` to e.g. `languages/xh.json`, translate the left-hand words, and run `npm test`. The tests **fail unless the language covers all 96 C++ keywords, all directives, and the same library and headers as isiZulu**. They also convert a C++ program into the new language, compile it, and check that the output matches. The VS Code highlighting is generated from these files.
 
 Every local word must be **one token** (use `_` instead of spaces) and must not clash with common identifiers.
